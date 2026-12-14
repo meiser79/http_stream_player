@@ -1,5 +1,10 @@
 # HTTP Stream Player for Music Assistant
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.**
+> [OzGav/music-assistant-web-broadcast](https://github.com/OzGav/music-assistant-web-broadcast)
+> now has all the features of this provider. Please use it instead.
+
 A custom [Music Assistant](https://music-assistant.io) player provider that exposes virtual players as
 **stable, persistent HTTP MP3 streams**. Any device that can play an internet radio URL (web radios,
 VLC, browsers, a Toniebox via [TeddyCloud](https://github.com/toniebox-reverse-engineering/teddycloud), …)
